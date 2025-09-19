@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 92%;
+    height: 100vh;
+    background-color: white;
+    position: relative;
+    margin: 0 auto;
+}
+
+
+.bg-shapes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.shape {
+    position: absolute;
+    background: linear-gradient(135deg, #A717FE, #8B5CF6);
+    opacity: 0.1;
+    /* border-radius: 20px; */
+    /* bottom: 30%; */
+}
+
+.shape-1 {
+    width: 130px;
+    height: 1000px;
+    top: 20%;
+    right: 10%;
+    transform: rotate(45deg);
+    top: -5%;
+    left: 50%;
+}
+
+.shape-2 {
+    width: 130px;
+    height: 700px;
+    top: 20%;
+    left: 35%;
+    transform: rotate(-30deg);
+}
+
+.shape-3 {
+    width: 130px;
+    height: 800px;
+    top: 20%;
+    right: 25%;
+    transform: rotate(60deg);
+}
+
+
+.navbar {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    padding: 0 2%;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.logo h1 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.menu-items {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    color: black;
+    justify-content: space-between;
+    width: 40%;
+    font-weight: 500;
+    transform: translateX(-10%);
+}
+
+.menu-items span {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.menu-items span.active {
+    color: #A717FE;
+    text-decoration: underline;
+}
+
+.menu-items span:hover {
+    color: #A717FE;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    font-size: 1.125rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    gap: 1rem;
+    color: #A717FE;
+}
+
+.bell-icon, .profile-img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.profile-img {
+    border-radius: 50%;
+}
+
+
+.content-body {
+    width: 100%;
+    height: calc(100vh - 10vh);
+    display: flex;
+    position: relative;
+    z-index: 2;
+}
+
+
+.sidebar {
+    width: 18%;
+    min-height: 80vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    position: relative;
+    padding: 20px 0;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 500;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 10px 10px 10px;
+}
+
+.sidebar-item.active {
+    background-color: #A717FE;
+    margin-left: 10px;
+    margin-right: 0;
+    border-radius: 13px 0 0 13px;
+}
+
+.sidebar-item:hover:not(.active) {
+    background-color: #333;
+}
+
+.sidebar-item img {
+    width: 20px;
+    height: 20px;
+}
+
+.sidebar-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    margin-top: 20px;
+}
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 10px;
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+}
+
+.logout:hover {
+    background-color: #333;
+    border-radius: 12px;
+}
+
+.logout img {
+    width: 20px;
+    height: 20px;
+    transform: rotate(180deg);
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000;
+}
+
+.feedback-btn {
+    background-color: transparent;
+    border: 1px solid #A717FE;
+    color: #A717FE;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.feedback-btn:hover {
+    background-color: #A717FE;
+    color: white;
+}
+
+
+.top-actions {
+    width: 80%;
+    height: 10%;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    /* background-color: #A717FE; */
+}
+
+.action-btn {
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1.125rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+
+.main-cards {
+    display: flex;
+    /* gap: -20px; */
+    justify-content: space-between;
+    margin: 20px 0;
+    /* top: 100%; */
+    /* background-color: #8B5CF6; */
+    width: 50%;
+     position: absolute; 
+    left: 10%;
+    top: 35%;
+   
+}
+
+.main-card {
+    background-color: #000;
+    color: white;
+    padding: 60px 40px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 300px;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #A717FE; */
+   
+}
+
+.main-card:hover {
+    background-color: #333;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.main-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+
+.bottom-action {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    bottom: 10%;
+    position: absolute;
+    width: 90%;
+    height: 10%;
+    /* background-color: #A717FE; */
+    position: absolute;
+    left: -15%;
+}
+
+.status-btn {
+    background-color: #000;
+    color: white;
+    border: 1px solid #A717FE;
+    padding: 15px 40px;
+    border-radius: 10px;
+    font-size: 1.125rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.status-btn:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+
+.latest-update {
+    background-color: #000;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    position: absolute;
+    right: 40px;
+    top: 200px;
+    width: 350px;
+    height: fit-content;
+}
+
+.latest-update h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.update-content p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+.update-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+.chat-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #A717FE;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 100;
+    box-shadow: 0 5px 20px rgba(167, 23, 254, 0.3);
+}
+
+.chat-widget:hover {
+    background-color: #8B5CF6;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(167, 23, 254, 0.4);
+}
+
+.chat-icon {
+    font-size: 20px;
+}
+
+.chat-widget span {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+
+@media (max-width: 1400px) {
+    .container {
+        max-width: 92%;
+    }
+    
+    .latest-update {
+        position: relative;
+        right: auto;
+        top: auto;
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .main-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .top-actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+    }
+    
+    .menu-items {
+        gap: 20px;
+        font-size: 0.875rem;
+    }
+    
+    .main-content {
+        padding: 20px;
+    }
+    
+    .sidebar {
+        width: 200px;
+    }
+    
+    .main-card {
+        min-width: 200px;
+        padding: 40px 20px;
+    }
+    
+    .main-card h3 {
+        font-size: 1.25rem;
+    }
+}
